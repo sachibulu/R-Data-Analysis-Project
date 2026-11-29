@@ -1,0 +1,4 @@
+"Cluster","Heart_Rate","Blood_Oxygen","Step_Count_Capped","Sleep_Duration","Stress_Level"
+"1",0.003,0.002,-0.352,0.008,0.902
+"2",-0.008,-0.005,1.832,0.015,0.022
+"3",0,0,-0.352,-0.013,-0.881
