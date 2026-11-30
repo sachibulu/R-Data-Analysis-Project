@@ -14,17 +14,17 @@ dir.create(here("outputs", "model_results"), recursive = TRUE, showWarnings = FA
 dir.create(here("outputs", "tables"), recursive = TRUE, showWarnings = FALSE)
 dir.create(here("outputs", "plots"), recursive = TRUE, showWarnings = FALSE)
 
-# 1. Load Dataset (Prioritizes Member 3 -> Member 2 -> Raw fallback)
+# 1. Load Dataset
 features_path <- here("data", "processed", "smartwatch_features.csv")
 cleaned_path  <- here("data", "processed", "smartwatch_cleaned.csv")
 raw_path      <- here("data", "raw", "smartwatch_uncleaned.csv")
 
 if (file.exists(features_path)) {
   df <- read.csv(features_path, stringsAsFactors = FALSE)
-  cat("Loaded Member 3 feature dataset:", features_path, "\n")
+  cat("Loaded feature dataset:", features_path, "\n")
 } else if (file.exists(cleaned_path)) {
   df <- read.csv(cleaned_path, stringsAsFactors = FALSE)
-  cat("Loaded Member 2 cleaned dataset:", cleaned_path, "\n")
+  cat("Loaded cleaned dataset:", cleaned_path, "\n")
 } else {
   df <- read.csv(raw_path, stringsAsFactors = FALSE)
   cat("Loaded raw dataset (fallback):", raw_path, "\n")
