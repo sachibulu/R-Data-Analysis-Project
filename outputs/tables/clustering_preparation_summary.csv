@@ -1,0 +1,8 @@
+"Step","Value"
+"Rows before filtering",10000
+"Heart rate above 220 set to missing",39
+"Sleep duration below 0 or above 24 set to missing",1
+"Stress level not numeric (e.g. Very High) set to missing",49
+"Rows removed (missing values in clustering variables)",1038
+"Rows used for clustering",8962
+"Step count cap (99th percentile)",31901.23

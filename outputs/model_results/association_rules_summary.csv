@@ -1,0 +1,11 @@
+"Metric","Value"
+"Transactions",10000
+"Items",15
+"Minimum support",0.02
+"Minimum confidence",0.5
+"Rules found",253
+"Rules after removing redundant rules",97
+"Rules with lift above 1.05",15
+"Minimum lift",0.985
+"Maximum lift",1.1127
+"Average lift",1.0243
