@@ -1,0 +1,8 @@
+Variable,Problem,Applied_Action
+User ID,Missing identifiers,Missing identifiers retained for investigation
+Heart Rate (BPM),Missing measurements,Missing values replaced using median imputation
+Blood Oxygen Level (%),Missing measurements,Missing values retained
+Step Count,Missing measurements,Missing values retained
+Sleep Duration (hours),Missing and invalid text values,Converted to numeric; invalid values converted to NA
+Activity Level,Inconsistent spelling,Known spelling variations standardised
+Stress Level,Mixed representations,Whitespace removed; values retained for investigation
