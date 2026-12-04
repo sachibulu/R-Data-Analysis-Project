@@ -1,0 +1,8 @@
+"Step","Value"
+"Rows before filtering",10000
+"Heart rates above 220 BPM treated as implausible",39
+"Sleep durations outside 0-24 hours treated as invalid",0
+"Non-numeric stress values excluded",49
+"Rows removed due to missing clustering variables",1038
+"Rows retained for clustering",8962
+"Step count cap (99th percentile)",31901.23

@@ -1,0 +1,7 @@
+"Metric","Value"
+"Selected k",3
+"Observations used",8962
+"Total within-cluster SS",33056.88
+"Between-cluster SS",11748.12
+"Between SS / Total SS (%)",26.22
+"Average silhouette width (sample)",0.1692

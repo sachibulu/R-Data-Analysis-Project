@@ -1,0 +1,3 @@
+"Rank","Model","RMSE","MAE","R_Squared","Performance"
+1,"Multiple Linear Regression",2.8799,2.4898,6e-04,"Best Performing Model"
+2,"Random Forest Regression (Tuned)",2.8866,2.4912,0,"Second Best Model"

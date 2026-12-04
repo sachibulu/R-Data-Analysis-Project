@@ -2,9 +2,9 @@ Metric,Value
 Original Rows,10000
 Original Columns,7
 Missing Values Before Cleaning,1351
-Missing Values After Cleaning,1198
+Missing Values After Cleaning,1399
 Exact Duplicates Before Cleaning,0
 Exact Duplicates After Cleaning,0
-Potential Outlier Records Identified,596
+Potential Outlier Records Identified,595
 Final Rows,10000
 Final Columns,7

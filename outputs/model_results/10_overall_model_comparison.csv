@@ -1,0 +1,5 @@
+"Task","Model","Primary_Metric","Primary_Metric_Value","Best_in_Task"
+"Regression","Multiple Linear Regression","RMSE",2.8799,TRUE
+"Regression","Random Forest Regression (Tuned)","RMSE",2.8866,FALSE
+"Classification","Decision Tree (Tuned)","Accuracy",0.3187,TRUE
+"Classification","Random Forest Classifier (Tuned)","Accuracy",0.3147,FALSE

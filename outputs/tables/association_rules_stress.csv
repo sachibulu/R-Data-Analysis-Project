@@ -1,0 +1,73 @@
+"LHS","RHS","Support","Confidence","Lift","Count"
+"{Activity=Sedentary,Sleep=Short,Steps=Higher}","{Stress=Medium}",0.0224,0.4667,1.1911,224
+"{Activity=Sedentary,Steps=Higher,HeartRate=Normal}","{Stress=Medium}",0.0276,0.4444,1.1344,276
+"{Sleep=Moderate,HeartRate=Lower}","{Stress=High}",0.0141,0.3219,1.1307,141
+"{Activity=Active,Sleep=Short,Steps=Higher}","{Stress=High}",0.0157,0.3198,1.1231,157
+"{Activity=Highly Active,Sleep=Short,Steps=Lower}","{Stress=Low}",0.033,0.3343,1.1197,330
+"{Activity=Highly Active,Sleep=Short,Steps=Higher}","{Stress=High}",0.0141,0.3176,1.1154,141
+"{Activity=Highly Active,Sleep=Short,Steps=Middle}","{Stress=Medium}",0.0215,0.4361,1.1131,215
+"{Activity=Highly Active,HeartRate=Lower}","{Stress=Low}",0.0154,0.3319,1.1115,154
+"{Activity=Sedentary,Sleep=Moderate,Steps=Lower}","{Stress=High}",0.0166,0.3162,1.1106,166
+"{Activity=Sedentary,Sleep=Moderate,Steps=Middle}","{Stress=Medium}",0.0103,0.4346,1.1092,103
+"{Activity=Sedentary,HeartRate=Lower}","{Stress=High}",0.0161,0.3132,1.1002,161
+"{Activity=Active,HeartRate=Lower}","{Stress=High}",0.0153,0.3122,1.0968,153
+"{Sleep=Short,Steps=Lower,HeartRate=Lower}","{Stress=High}",0.0149,0.3117,1.0949,149
+"{Activity=Active,Sleep=Moderate,Steps=Higher}","{Stress=Medium}",0.0102,0.4286,1.0939,102
+"{Activity=Highly Active,Steps=Higher}","{Stress=High}",0.0234,0.3095,1.0872,234
+"{Steps=Lower,HeartRate=Lower}","{Stress=High}",0.0239,0.3092,1.086,239
+"{Steps=Higher,HeartRate=Lower}","{Stress=Low}",0.0111,0.3236,1.0838,111
+"{Sleep=Short,Steps=Lower,HeartRate=Lower}","{Stress=Low}",0.0154,0.3222,1.079,154
+"{Steps=Lower,HeartRate=Lower}","{Stress=Low}",0.0249,0.3221,1.0788,249
+"{Activity=Sedentary,Steps=Higher}","{Stress=Medium}",0.0334,0.4223,1.0777,334
+"{Sleep=Long,HeartRate=Normal}","{Stress=High}",0.0126,0.3066,1.0768,126
+"{Activity=Highly Active,Steps=Middle}","{Stress=Medium}",0.0344,0.4195,1.0707,344
+"{Sleep=Long}","{Stress=High}",0.0154,0.3037,1.0669,154
+"{Activity=Highly Active,Steps=Lower}","{Stress=Low}",0.051,0.3186,1.0668,510
+"{Activity=Active,Sleep=Moderate,HeartRate=Normal}","{Stress=Medium}",0.0328,0.4178,1.0664,328
+"{Sleep=Moderate,Steps=Higher}","{Stress=Low}",0.0231,0.3173,1.0627,231
+"{HeartRate=Lower}","{Stress=High}",0.0453,0.3024,1.0622,453
+"{Activity=Active,Sleep=Moderate,Steps=Lower}","{Stress=Medium}",0.0197,0.4156,1.0608,197
+"{Sleep=Short,Steps=Higher,HeartRate=Normal}","{Stress=Medium}",0.0477,0.4155,1.0605,477
+"{Activity=Sedentary,Sleep=Short,Steps=Lower}","{Stress=Low}",0.0314,0.3153,1.0558,314
+"{Activity=Sedentary,Steps=Middle}","{Stress=High}",0.025,0.3005,1.0554,250
+"{Sleep=Short,Steps=Lower}","{Stress=Low}",0.0954,0.3151,1.0551,954
+"{Activity=Sedentary,Sleep=Short,HeartRate=Normal}","{Stress=Medium}",0.0658,0.4128,1.0536,658
+"{HeartRate=Higher}","{Stress=Low}",0.0151,0.3146,1.0535,151
+"{HeartRate=Lower}","{Stress=Low}",0.0471,0.3144,1.053,471
+"{Activity=Sedentary,Steps=Middle,HeartRate=Normal}","{Stress=Medium}",0.0272,0.4115,1.0503,272
+"{Activity=Active,Sleep=Moderate}","{Stress=Medium}",0.0403,0.4108,1.0485,403
+"{Sleep=Moderate,Steps=Middle,HeartRate=Normal}","{Stress=Medium}",0.0256,0.4103,1.0471,256
+"{Activity=Active,Steps=Middle,HeartRate=Normal}","{Stress=Low}",0.0206,0.3126,1.0469,206
+"{Activity=Sedentary,Steps=Lower,HeartRate=Normal}","{Stress=Low}",0.0412,0.3119,1.0445,412
+"{Sleep=Short,Steps=Middle}","{Stress=Medium}",0.0628,0.4091,1.0442,628
+"{Activity=Sedentary,Steps=Lower}","{Stress=Low}",0.0521,0.3118,1.0442,521
+"{Steps=Higher,HeartRate=Normal}","{Stress=Medium}",0.0787,0.4084,1.0424,787
+"{Sleep=Short,Steps=Higher}","{Stress=Medium}",0.0589,0.4079,1.0411,589
+"{Activity=Highly Active,Sleep=Moderate}","{Stress=Low}",0.03,0.3106,1.0401,300
+"{Activity=Sedentary,Steps=Middle}","{Stress=Medium}",0.0339,0.4075,1.0399,339
+"{Activity=Active,Steps=Lower,HeartRate=Normal}","{Stress=Medium}",0.0515,0.4071,1.0391,515
+"{Steps=Middle,HeartRate=Normal}","{Stress=Medium}",0.0826,0.4063,1.037,826
+"{Activity=Active,Steps=Middle}","{Stress=Low}",0.0255,0.3095,1.0364,255
+"{Steps=Middle}","{Stress=Medium}",0.1026,0.4051,1.0338,1026
+"{Steps=Lower}","{Stress=Low}",0.1532,0.3079,1.0311,1532
+"{Sleep=Moderate,HeartRate=Normal}","{Stress=Medium}",0.0978,0.4028,1.0281,978
+"{Activity=Sedentary,HeartRate=Normal}","{Stress=Medium}",0.106,0.4024,1.0271,1060
+"{Activity=Highly Active,Sleep=Short}","{Stress=Low}",0.0596,0.3064,1.0262,596
+"{Activity=Sedentary,Sleep=Short}","{Stress=Medium}",0.0809,0.4019,1.0257,809
+"{Activity=Active,Steps=Lower}","{Stress=Medium}",0.0644,0.4015,1.0247,644
+"{Sleep=Long}","{Stress=Low}",0.0155,0.3057,1.0238,155
+"{Sleep=Short,HeartRate=Normal}","{Stress=Medium}",0.1933,0.401,1.0236,1933
+"{Activity=Active,HeartRate=Normal}","{Stress=Medium}",0.1042,0.3995,1.0198,1042
+"{HeartRate=Normal}","{Stress=Medium}",0.3179,0.3982,1.0164,3179
+"{Activity=Active,Sleep=Moderate,HeartRate=Normal}","{Stress=Low}",0.0238,0.3032,1.0154,238
+"{Steps=Higher}","{Stress=Medium}",0.0951,0.3977,1.0152,951
+"{Activity=Highly Active}","{Stress=Low}",0.0969,0.3026,1.0135,969
+"{Activity=Active}","{Stress=Medium}",0.1292,0.3957,1.01,1292
+"{Sleep=Short}","{Stress=Medium}",0.2399,0.395,1.0081,2399
+"{Sleep=Moderate}","{Stress=Medium}",0.119,0.3939,1.0054,1190
+"{Activity=Sedentary}","{Stress=Medium}",0.1312,0.3936,1.0047,1312
+"{HeartRate=Higher}","{Stress=Medium}",0.0186,0.3875,0.989,186
+"{Activity=Highly Active}","{Stress=Medium}",0.1231,0.3844,0.9812,1231
+"{Steps=Lower}","{Stress=Medium}",0.1906,0.383,0.9776,1906
+"{HeartRate=Lower}","{Stress=Medium}",0.054,0.3605,0.9201,540
+"{Sleep=Long}","{Stress=Medium}",0.0181,0.357,0.9112,181

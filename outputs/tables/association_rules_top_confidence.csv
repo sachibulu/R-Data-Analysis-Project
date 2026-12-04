@@ -1,0 +1,11 @@
+"LHS","RHS","Support","Confidence","Lift","Count"
+"{Activity=Highly Active,Sleep=Moderate,Steps=Higher}","{HeartRate=Normal}",0.0207,0.8625,1.0804,207
+"{Sleep=Moderate,Stress=Medium,Steps=Higher}","{HeartRate=Normal}",0.0244,0.8531,1.0687,244
+"{Activity=Highly Active,Sleep=Moderate,Stress=Medium}","{HeartRate=Normal}",0.0314,0.8509,1.066,314
+"{Activity=Highly Active,Sleep=Moderate,Steps=Middle}","{HeartRate=Normal}",0.0218,0.8385,1.0503,218
+"{Activity=Highly Active,Stress=Medium,Steps=Higher}","{HeartRate=Normal}",0.0241,0.8339,1.0446,241
+"{Activity=Highly Active,Sleep=Moderate,Stress=High}","{HeartRate=Normal}",0.0231,0.8309,1.0409,231
+"{Stress=Medium,Steps=Higher}","{HeartRate=Normal}",0.0787,0.8275,1.0366,787
+"{Sleep=Moderate,Steps=Higher}","{HeartRate=Normal}",0.0601,0.8255,1.0341,601
+"{Activity=Highly Active,Sleep=Moderate}","{HeartRate=Normal}",0.0797,0.8251,1.0335,797
+"{Sleep=Moderate,Stress=Medium,Steps=Middle}","{HeartRate=Normal}",0.0256,0.8232,1.0311,256

@@ -1,0 +1,16 @@
+"Item","Support"
+"HeartRate=Normal",0.7983
+"Sleep=Short",0.6074
+"Steps=Lower",0.4976
+"Stress=Medium",0.3918
+"Activity=Sedentary",0.3333
+"Activity=Active",0.3265
+"Activity=Highly Active",0.3202
+"Sleep=Moderate",0.3021
+"Stress=Low",0.2986
+"Stress=High",0.2847
+"Steps=Middle",0.2533
+"Steps=Higher",0.2391
+"HeartRate=Lower",0.1498
+"Sleep=Long",0.0507
+"HeartRate=Higher",0.048
