@@ -1,0 +1,3 @@
+Model,RMSE,MAE,R_Squared
+Multiple Linear Regression,2.8799,2.4898,6e-4
+Random Forest Regression (Tuned),2.8866,2.4912,0
